@@ -13,6 +13,7 @@
     "strictNullChecks": true,
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,
+    "skipLibCheck": true,
     "types": ["@types/node", "@adonisjs/core", "@adonisjs/ally"]
   },
   "include": ["**/*"],
