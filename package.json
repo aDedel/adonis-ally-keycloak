@@ -1,6 +1,6 @@
 {
   "name": "@dedel.alex/ally-keycloak",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "description": "Keycloak authentication provider for AdonisJS",
   "main": "build/providers/index.js",
   "files": [
