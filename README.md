@@ -1,5 +1,13 @@
 # Install Keycloak in Adonis
 
+## Install dependency
+
+```bash
+npm i @dedel.alex/ally-keycloak @adonisjs/ally@^4
+```
+
+Requires `@adonisjs/ally` and `@adonisjs/core` (AdonisJS 5) as peer dependencies.
+
 - Run `node ace configure @dedel.alex/ally-keycloak`. The configure command needs the package name and not the package path.
 - Inform typescript about your driver by defining a mapping inside the `contracts/ally.ts` file.
 
